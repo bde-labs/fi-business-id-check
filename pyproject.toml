@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fi-business-id-check"
+version = "0.1.0"
+description = "Check one saved Finnish Business ID offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["business-id", "checksum", "finnish", "modulus-11", "offline", "validator"]
+
+[project.scripts]
+fi-business-id-check = "fi_business_id_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/fi-business-id-check"
+Issues = "https://github.com/bde-labs/fi-business-id-check/issues"
+
+[tool.setuptools]
+packages = ["fi_business_id_check"]
